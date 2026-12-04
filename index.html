@@ -3,15 +3,60 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hello World!! App</title>
+    <title>BRM Cloud</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="container">
-        <h1 id="greeting">Hello World!!</h1>
-        <p>Welcome to the BRM static web app.</p>
-        <button id="changeBtn">Change Greeting</button>
-    </div>
+    <a class="skip-link" href="#content">Skip to main content</a>
+
+    <header class="site-header" aria-label="Main site header">
+        <div class="header-top">
+            <div class="site-shell header-inner">
+                <div class="brand-lockup">
+                    <a class="source-brand" href="https://thesource.nlr.gov" aria-label="theSOURCE home">
+                        <span class="source-the">the</span><span class="source-source">SOURCE</span>
+                    </a>
+                    <a class="nlr-brand" href="https://www.nlr.gov/" aria-label="National Laboratory of the Rockies">
+                        <img src="https://thesource.nlr.gov/images/thesourcelibraries/default-album/nlr-logo-horizontal.svg?sfvrsn=8abcafc8_2" alt="National Laboratory of the Rockies">
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <nav class="primary-nav" aria-label="Primary navigation">
+            <div class="site-shell">
+                <a class="nav-link" href="#content" aria-current="page">Home</a>
+            </div>
+        </nav>
+
+        <div class="app-title-bar">
+            <div class="site-shell">
+                <span>BRM Cloud</span>
+            </div>
+        </div>
+    </header>
+
+    <main id="content" class="page-main">
+        <section class="greeting-card" aria-labelledby="greeting">
+            <h1 id="greeting">Hello World!!</h1>
+            <p>Welcome to the BRM static web app.</p>
+            <button id="changeBtn" type="button">Change Greeting</button>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="site-shell footer-inner">
+            <div class="footer-brand">
+                <strong>BRM Cloud</strong>
+                <span>National Laboratory of the Rockies</span>
+            </div>
+            <a href="https://thesource.nlr.gov">theSOURCE</a>
+        </div>
+    </footer>
+
     <script src="script.js"></script>
 </body>
 </html>
